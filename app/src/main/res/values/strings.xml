@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Hush</string>
+    <string name="wireless_debugging">Wireless debugging</string>
+    <string name="hiding">Hiding is on</string>
+    <string name="hidden">Hidden</string>
+    <string name="visible">Visible</string>
+    <string name="off">Off</string>
+    <string name="stop">Stop</string>
+    <string name="stop_hiding">Stop hiding</string>
+</resources>

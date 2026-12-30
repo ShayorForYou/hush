@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="backdrop">#F8F6F2</color>
+    <style name="Theme.Hush" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/backdrop</item>
+    </style>
+
+    <!-- Only for the launch screen, when a theme was chosen in Hush. -->
+    <style name="Theme.Hush.Day">
+        <item name="android:windowBackground">#F8F6F2</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">#F8F6F2</item>
+    </style>
+    <style name="Theme.Hush.Night">
+        <item name="android:windowBackground">#131211</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">#131211</item>
+    </style>
+</resources>

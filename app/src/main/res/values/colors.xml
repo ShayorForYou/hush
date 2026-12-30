@@ -1,0 +1,9 @@
+<resources>
+    <color name="notice_ink">#1D1B18</color>
+    <color name="notice_ground">#FFFFFF</color>
+    <color name="notice_soft">#A6000000</color>
+    <color name="notice_edge">#40161616</color>
+    <color name="notice_fill">#0F000000</color>
+    <color name="notice_press">#33808080</color>
+    <color name="notice_live">#B5301C</color>
+</resources>
